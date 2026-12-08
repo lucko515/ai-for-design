@@ -14,6 +14,8 @@ npm run dev
 
 Open http://localhost:5173. An alternative port is supported: `npm run dev -- --port 5174`.
 
+**Want to use OpenCode with a local Ollama model?** Follow the **[OpenCode + Ollama walkthrough](docs/opencode-ollama.md)** for installation, the exact folder to open, model configuration, prompts and verification. Dyad remains available. OpenCode reads the extracted project folder directly; you do not upload its files one by one.
+
 ## The six demos
 
 | Demo | Work to inspect | Exact prompts |
@@ -22,8 +24,8 @@ Open http://localhost:5173. An alternative port is supported: `npm run dev -- --
 | 2 · Claude Design | Build an app → inspect behavior → refine → capture decisions | [Demo 2 prompts](prompts/02-claude) |
 | 3 · Claude Design system | Build reusable system → select it in a fresh project → build Team Spaces → compare | [Demo 3 prompts](prompts/02b-claude-design-system) |
 | 4 · ChatGPT Images | Hero → targeted edit → crops → icon/mark concepts → asset record | [Image prompts](prompts/03-chatgpt) |
-| 5 · Open-source workflow | Dyad project → bounded extension → local-model tokens → validation and repair | [Dyad prompts](prompts/04-open-source) |
-| 6 · Coding assistant | Two visible defects → red tests → small repair → green tests and browser checks | [Repair prompts](prompts/05-repair) |
+| 5 · Open-source workflow | Dyad or OpenCode + Ollama → bounded extension → local-model tokens → validation and repair | [Shared prompts](prompts/04-open-source) · [OpenCode setup](docs/opencode-ollama.md) |
+| 6 · Coding assistant | Two visible defects → red tests → small repair → green tests and browser checks | [Repair prompts](prompts/05-repair) · [OpenCode walkthrough](docs/opencode-ollama.md#6-optional-repeat-the-repair-demo-with-opencode) |
 
 Watch first or work through the materials later. You do not need accounts in every tool to use the reference and exercises.
 
@@ -33,6 +35,8 @@ Watch first or work through the materials later. You do not need accounts in eve
 - `assets/`: prepared generated images, reference screenshots and licensed Lucide SVGs.
 - `data/`: synthetic catalog, feedback, acceptance checks, theme examples and source links.
 - `prompts/`: the exact staged instructions used in the session.
+- `docs/opencode-ollama.md`: the optional OpenCode route using the same app and prompts.
+- `examples/opencode/`: two opt-in setup files for OpenCode V2 and the Ollama model; the guide explains where they go.
 - `exercises/repair/`: deliberately broken starting point for Demo 6.
 - `solutions/repair/logic.js`: prepared repair, kept separate from the exercise.
 - `tools/`: local-model theme generation, contrast validation and exercise reset.
@@ -108,6 +112,8 @@ node tools/check-theme.mjs data/theme-night.json
 ```
 
 In Dyad, import a **copy** of this Node-based project and use **AI_RULES.md**. Choose **Build** mode, then **Model → All models → Ollama**, and select a model installed on your machine. The preparation smoke test used **qwen3.5:9b-q4_K_M**; the separate theme CLI example uses **qwen2.5:3b** by default. In Preview, open **/app/index.html** to show the reference app; **/** shows the participant launchpad. Import remains experimental, so verify it on your machine. The direct Ollama API path also works without Dyad.
+
+For **OpenCode + Ollama**, follow the **[additional walkthrough](docs/opencode-ollama.md)**. It keeps the same Qwen model family and workshop exercises, with an explicit 64K context configuration. Start OpenCode in the repository root and preview the app in your browser. The **Dyad import prompt** is specific to Dyad; the guide explains which remaining prompts to reuse.
 
 ## Tool access and sources
 
