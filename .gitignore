@@ -1,0 +1,8 @@
+node_modules/
+evidence/
+.workshop-backups/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log

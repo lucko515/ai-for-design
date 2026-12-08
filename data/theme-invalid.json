@@ -1,0 +1,10 @@
+{
+  "name": "Deliberately low contrast",
+  "paper": "#ffffff",
+  "ink": "#eeeeee",
+  "primary": "#dddddd",
+  "onPrimary": "#ffffff",
+  "surface": "#ffffff",
+  "muted": "#cccccc",
+  "line": "#eeeeee"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "First Day Workshop",
+  "colors": {
+    "paper": "#f6f3eb",
+    "ink": "#172c35",
+    "primary": "#006b66",
+    "onPrimary": "#ffffff",
+    "surface": "#ffffff",
+    "muted": "#53636b",
+    "line": "#c2cec8"
+  },
+  "type": {
+    "heading": "Georgia, serif",
+    "body": "Arial, sans-serif",
+    "bodySize": "17px",
+    "bodyLineHeight": 1.55
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "radius": {
+    "control": 8,
+    "card": 12,
+    "panel": 16
+  },
+  "minimumControlHeight": 44,
+  "focus": {
+    "width": 3,
+    "offset": 4,
+    "color": "#006b66"
+  }
+}

@@ -1,0 +1,22 @@
+✔ empty kit cannot proceed (0.617875ms)
+✔ starter kit costs nine points (0.055875ms)
+✔ exact budget can proceed (0.03375ms)
+✔ over budget cannot proceed (0.030125ms)
+✔ failure preserves the selected IDs (0.240292ms)
+✔ recovery does not alias the previous array (0.036833ms)
+✔ valid date accepted (0.773292ms)
+✔ impossible date rejected (0.057375ms)
+✔ empty date rejected (0.045167ms)
+✔ black on white contrast is 21 (0.110958ms)
+✔ valid theme passes all four pairs (0.123833ms)
+✔ low-contrast body text rejected (0.04425ms)
+✔ CSS injection rejected as a color (0.040291ms)
+✔ missing onPrimary rejected (0.024584ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34.929334

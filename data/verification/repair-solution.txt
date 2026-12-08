@@ -1,0 +1,12 @@
+✔ kit above the budget cannot continue (0.271875ms)
+✔ connection failure preserves selected equipment (0.252375ms)
+✔ valid kit still continues (0.036208ms)
+✔ empty kit still blocked (0.028666ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 31.270333

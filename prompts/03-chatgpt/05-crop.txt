@@ -1,0 +1,1 @@
+Adapt the attached approved hero to a portrait 3:4 composition. Preserve the visual identity and key objects; reposition rather than stretching them. Keep a quiet region for a separately rendered heading. No baked-in text. The destination is a narrow onboarding panel. I will compare this with simply cropping the original in CSS.

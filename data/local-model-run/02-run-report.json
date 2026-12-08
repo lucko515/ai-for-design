@@ -1,0 +1,79 @@
+{
+  "time": "2026-12-07T00:12:50.446Z",
+  "model": "qwen2.5:3b",
+  "endpoint": "http://127.0.0.1:11434",
+  "elapsedMs": 1270,
+  "prompt": "Repair this theme JSON: {\"name\":\"FirstDayDarkTheme\",\"paper\":\"#1E1E1E\",\"ink\":\"#BDBDBD\",\"primary\":\"#90CAF0\",\"onPrimary\":\"#000000\",\"surface\":\"#1E1E1E\",\"muted\":\"#6C757D\",\"line\":\"#BDBDBD\"}. Change ONLY muted to a light color that contrasts with paper at >=4.5:1. Keep every other field exactly identical. Return the complete object as JSON matching: {\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\"},\"paper\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"ink\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"primary\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"onPrimary\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"surface\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"muted\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"line\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"}},\"required\":[\"name\",\"paper\",\"ink\",\"primary\",\"onPrimary\",\"surface\",\"muted\",\"line\"],\"additionalProperties\":false}",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "paper": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "ink": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "primary": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "onPrimary": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "surface": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "muted": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "line": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      }
+    },
+    "required": [
+      "name",
+      "paper",
+      "ink",
+      "primary",
+      "onPrimary",
+      "surface",
+      "muted",
+      "line"
+    ],
+    "additionalProperties": false
+  },
+  "validation": {
+    "ok": true,
+    "checks": [
+      {
+        "label": "Body",
+        "ratio": 8.87
+      },
+      {
+        "label": "Button",
+        "ratio": 11.89
+      },
+      {
+        "label": "Secondary text",
+        "ratio": 15.7
+      },
+      {
+        "label": "Surface text",
+        "ratio": 8.87
+      }
+    ]
+  },
+  "output": "02-repaired-accepted.json",
+  "provider": "Ollama local API",
+  "evalCount": 93,
+  "outputPathNote": "Path relative to this saved evidence folder; original generation copied unchanged."
+}

@@ -1,0 +1,1 @@
+Capture the actual visual decisions in this app: semantic colors, typography, spacing, radius, button and field states, selected item, summary, error and demo receipt. Distinguish implemented choices from suggestions. Provide a compact design inventory we can reuse in the next demo. Do not call this inventory a published or installed Claude Design system.

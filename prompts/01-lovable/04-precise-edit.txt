@@ -1,0 +1,1 @@
+In the hero only, improve the relationship between heading, illustration and primary action at desktop and narrow widths. Preserve the exact copy, palette, catalog, state transitions and all form behavior. Explain the intended change before editing. Show the changed files. Verify a 320px layout and the failure/retry path after the edit. Do not redesign other sections.

@@ -1,0 +1,23 @@
+{
+  "name": "first-day-ui-workshop",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Session 9: tested UI and graphics workshop materials",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test tests/domain.test.mjs",
+    "test:repair": "node --test tests/repair.test.mjs",
+    "test:solution": "node --test tests/solution.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "theme:local": "node tools/generate-theme.mjs",
+    "theme:check": "node tools/check-theme.mjs",
+    "reset:repair": "node tools/reset-repair.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

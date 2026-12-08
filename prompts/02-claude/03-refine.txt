@@ -1,0 +1,1 @@
+Refine the current app: make the selected-kit summary easy to find at every step, including narrow screens. Keep a clear primary action and visible keyboard focus. Preserve the selected items, team and date while changing presentation. Keep the same catalog and behavior. Explain the changed layout decision briefly.

@@ -1,0 +1,10 @@
+{
+  "name": "FirstDayDarkTheme",
+  "paper": "#1E1E1E",
+  "ink": "#BDBDBD",
+  "primary": "#90CAF0",
+  "onPrimary": "#000000",
+  "surface": "#1E1E1E",
+  "muted": "#F8F8F8",
+  "line": "#BDBDBD"
+}

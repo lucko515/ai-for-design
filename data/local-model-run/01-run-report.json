@@ -1,0 +1,62 @@
+{
+  "time": "2026-12-07T00:08:54.472Z",
+  "model": "qwen2.5:3b",
+  "endpoint": "http://127.0.0.1:11434",
+  "elapsedMs": 4152,
+  "prompt": "Create one elegant dark visual theme for a fictional employee onboarding app called First Day. Return JSON only matching this schema: {\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\"},\"paper\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"ink\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"primary\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"onPrimary\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"surface\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"muted\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"},\"line\":{\"type\":\"string\",\"pattern\":\"^#[0-9a-fA-F]{6}$\"}},\"required\":[\"name\",\"paper\",\"ink\",\"primary\",\"onPrimary\",\"surface\",\"muted\",\"line\"],\"additionalProperties\":false}. Use a very dark navy paper and surface, very light ink and muted text, a light mint primary button and very dark onPrimary button text. Body ink/paper, muted/paper, ink/surface and onPrimary/primary must each have contrast >=4.5:1. name should describe the theme. Do not return prose or code.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "paper": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "ink": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "primary": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "onPrimary": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "surface": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "muted": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "line": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      }
+    },
+    "required": [
+      "name",
+      "paper",
+      "ink",
+      "primary",
+      "onPrimary",
+      "surface",
+      "muted",
+      "line"
+    ],
+    "additionalProperties": false
+  },
+  "validation": {
+    "ok": false,
+    "reason": "Contrast below 4.5:1: Secondary text"
+  },
+  "output": "01-generated-rejected.json",
+  "provider": "Ollama local API",
+  "evalCount": 93,
+  "outputPathNote": "Path relative to this saved evidence folder; original generation copied unchanged."
+}

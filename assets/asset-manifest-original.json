@@ -1,0 +1,58 @@
+{
+  "prepared": "2026-12-01",
+  "case": "First Day, fictional workshop tool",
+  "assets": [
+    {
+      "files": [
+        "index.html",
+        "desktop.png",
+        "desktop-main.png",
+        "wireframe.png",
+        "wireframe-main.png",
+        "failure.png",
+        "failure-form.png",
+        "success.png",
+        "mobile.png",
+        "mobile-viewport.png"
+      ],
+      "origin": "Original local workshop reference and browser screenshots",
+      "note": "No production backend. These are not vendor-generated application outputs."
+    },
+    {
+      "files": [
+        "hero-before.png"
+      ],
+      "origin": "Generated with the available image-generation tool during preparation",
+      "prompt_summary": "3:2 editorial onboarding illustration, laptop/headset/card/open doorway, right-weighted composition, paper/navy/sage/orange palette, no text or brands",
+      "note": "Prompt summary, not a claim of an exact reproducible generation or a named model version."
+    },
+    {
+      "files": [
+        "hero-after.png",
+        "hero.png"
+      ],
+      "origin": "Edit of hero-before.png",
+      "instruction": "Remove only the potted plant behind the laptop; restore the ivory area and preserve all other elements.",
+      "observed": "Plant removed. Small changes also appear in the laptop, doorway and card. Not a pixel-preserving edit."
+    },
+    {
+      "files": [
+        "icon-concepts.png"
+      ],
+      "origin": "Generated raster concept sheet",
+      "prompt_summary": "Laptop, send paper plane, confirmation circle-check; uniform navy strokes on ivory, no text",
+      "note": "Not an SVG asset pack. Inspect small-size clarity and consistency."
+    },
+    {
+      "files": [
+        "laptop.svg",
+        "send.svg",
+        "circle-check.svg"
+      ],
+      "origin": "Lucide official repository",
+      "source": "https://github.com/lucide-icons/lucide/tree/main/icons",
+      "license": "See LICENSE-LUCIDE.txt",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

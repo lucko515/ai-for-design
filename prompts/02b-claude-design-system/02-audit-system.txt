@@ -1,0 +1,1 @@
+Audit First Day Workshop before reuse. Show the primary button, secondary button, labeled text input, selected card and error state. Check their values against firstday-tokens.json. Explain where the system is saved and how to select it for a new Design project. Do not claim it is attached to another project yet. Correct conflicting component rules. Preserve the supplied tokens.

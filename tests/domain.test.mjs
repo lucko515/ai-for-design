@@ -1,0 +1,16 @@
+import test from 'node:test';import assert from 'node:assert/strict';import '../app/logic.js';import '../data/catalog.js';const R=globalThis.FirstDay,C=globalThis.FIRSTDAY_CATALOG;
+test('empty kit cannot proceed',()=>assert.equal(R.canProceed([],C,10),false));
+test('starter kit costs nine points',()=>assert.equal(R.total(['pro','headset'],C),9));
+test('exact budget can proceed',()=>assert.equal(R.canProceed(['pro','headset','keys'],C,10),true));
+test('over budget cannot proceed',()=>assert.equal(R.canProceed(['pro','monitor'],C,10),false));
+test('failure preserves the selected IDs',()=>assert.deepEqual(R.nextSelectionOnFailure(['pro','headset']),['pro','headset']));
+test('recovery does not alias the previous array',()=>{let a=['pro'],b=R.nextSelectionOnFailure(a);b.push('headset');assert.deepEqual(a,['pro']);});
+test('valid date accepted',()=>assert.equal(R.validDate('2026-12-14'),true));
+test('impossible date rejected',()=>assert.equal(R.validDate('2026-02-30'),false));
+test('empty date rejected',()=>assert.equal(R.validDate(''),false));
+test('black on white contrast is 21',()=>assert.equal(R.contrast('#000000','#ffffff'),21));
+const theme={name:'Test',paper:'#ffffff',ink:'#111111',primary:'#123344',onPrimary:'#ffffff',surface:'#f6f6f6',muted:'#555555',line:'#cccccc'};
+test('valid theme passes all four pairs',()=>assert.equal(R.validateTheme(theme).ok,true));
+test('low-contrast body text rejected',()=>assert.equal(R.validateTheme({...theme,ink:'#eeeeee'}).ok,false));
+test('CSS injection rejected as a color',()=>assert.equal(R.validateTheme({...theme,primary:'url(https://example.com)'}).ok,false));
+test('missing onPrimary rejected',()=>assert.equal(R.validateTheme({...theme,onPrimary:undefined}).ok,false));

@@ -1,0 +1,94 @@
+{
+  "checkedAt": "2026-12-07T00:13:39.928Z",
+  "scope": "Exercise with the prepared solution temporarily applied; solution then removed and intentional defects restored. Asset-lab checks use the shared reference lab.",
+  "checks": [
+    {
+      "name": "primary action opens kit builder",
+      "pass": true
+    },
+    {
+      "name": "empty kit cannot continue",
+      "pass": true
+    },
+    {
+      "name": "starter kit totals nine",
+      "pass": true
+    },
+    {
+      "name": "over-budget kit blocked",
+      "pass": true
+    },
+    {
+      "name": "empty details show errors and focus first invalid",
+      "pass": true
+    },
+    {
+      "name": "review reflects actual selections",
+      "pass": true
+    },
+    {
+      "name": "failure preserves kit, team and date",
+      "pass": true
+    },
+    {
+      "name": "rapid repeated submit creates one demo receipt",
+      "pass": true
+    },
+    {
+      "name": "download states sent false",
+      "pass": true
+    },
+    {
+      "name": "theme switch preserves current state",
+      "pass": true
+    },
+    {
+      "name": "bad theme import rejected without changing colors",
+      "pass": true
+    },
+    {
+      "name": "valid theme import accepted",
+      "pass": true
+    },
+    {
+      "name": "dialog Escape returns focus to trigger",
+      "pass": true
+    },
+    {
+      "name": "command menu filters and applies action",
+      "pass": true
+    },
+    {
+      "name": "kit reflows at 320",
+      "pass": true
+    },
+    {
+      "name": "kit reflows at 375",
+      "pass": true
+    },
+    {
+      "name": "kit reflows at 1440",
+      "pass": true
+    },
+    {
+      "name": "comparison and crop controls work",
+      "pass": true
+    },
+    {
+      "name": "actual image upload decodes locally",
+      "pass": true
+    },
+    {
+      "name": "unsupported image input rejected",
+      "pass": true
+    },
+    {
+      "name": "no runtime exceptions",
+      "pass": true
+    },
+    {
+      "name": "no external network calls from fixture",
+      "pass": true
+    }
+  ]
+}

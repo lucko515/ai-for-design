@@ -1,0 +1,1 @@
+Inspect this imported First Day project. Read AI_RULES.md, package.json and data/acceptance-checks.txt. Explain how to run it and where the UI, shared behavior and assets live. Do not edit files yet. Identify which parts are local project code and which operations would call the selected model provider.

@@ -1,0 +1,16 @@
+FIRST DAY — ACCEPTANCE CONTRACT
+Fictional data only. No real employee identity, external service, payment or order.
+1. Empty kit cannot continue.
+2. Studio laptop (7) + headset (2) totals 9 fictional points.
+3. Studio laptop (7) + wide display (4) exceeds the budget of 10 and cannot continue.
+4. Missing team/date produces useful errors and focuses the first invalid field.
+5. The review lists the selected kit, team, date and total.
+6. Simulated failure preserves the kit and detail fields.
+7. Retry produces a clear demo confirmation and never claims a real request was sent.
+8. The summary download includes sent:false.
+9. A theme change preserves selected kit, details and current step.
+10. Invalid or low-contrast theme JSON is rejected without applying it.
+11. Keyboard users can open/close dialogs, see focus and reach controls.
+12. No horizontal page overflow at 320, 375 and 1440 CSS pixels.
+13. Asset uploads remain local; malformed images and oversized files are rejected.
+14. Behavior tests and visual review are distinct; a passing screenshot alone proves no workflow.

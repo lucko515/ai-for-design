@@ -1,0 +1,10 @@
+FIRST DAY — FICTIONAL REVIEW INBOX
+Product: Make the next action obvious before adding decoration.
+Brand: Keep the wordmark, original copy and a restrained palette.
+Operations: Make the selected items and budget visible.
+Support: A failed connection must not erase a person's choices.
+Design: Explore editorial warmth versus an operational layout.
+Access: The page must work at 320 CSS pixels and with a keyboard.
+Stakeholder: Can it feel dramatically different without rebuilding the flow?
+Engineering: Keep tokens and behavior separate. Show what changed.
+Decision for the workshop: two directions, one task, one unchanged interaction contract.

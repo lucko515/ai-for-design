@@ -1,0 +1,10 @@
+FIRST DAY WORKSHOP — REUSABLE DESIGN REFERENCES
+Fictional workplace tools. Calm editorial warmth, clear choices, honest outcomes.
+Source of truth: firstday-tokens.json. Heading Georgia, body Arial. Warm paper, dark ink, teal primary action, white surfaces. Use muted only for secondary text.
+Primary action: solid teal with white text, 8px radius, 44px minimum height. Secondary: outline. Focus: visible 3px teal outline offset 4px.
+Inputs: permanent visible label, specific error linked to input, preserve values after failure.
+Selected cards: 2px teal border plus visible Selected text; expose aria-pressed or equivalent state.
+Errors: explicit text and leading rule, never color alone. Summaries stay visible on the current step.
+Use real headings, buttons and inputs. Keyboard reachability and narrow screens are required.
+Demo receipts explicitly say no real request/booking was sent. No real employee data.
+Treat this file as a portable reference, not evidence that a native Claude design system has been installed.

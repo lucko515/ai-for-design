@@ -1,0 +1,7 @@
+TEAM SPACES — SECOND APP
+A new fictional room-booking prototype in the First Day brand.
+Rooms: Cove (2 people), Studio (6 people), Forum (12 people). All are synthetic.
+Flow: enter required capacity (1–12), filter out rooms that are too small, select one room, choose a time (09:00, 11:00 or 14:00), review, simulate confirmation.
+Capacity 6 must show Studio and Forum, not Cove. Capacity 13 must show a helpful no-match state. Missing room or time must block review with visible error. Back from review preserves choices.
+No login, backend, availability claims or actual booking. Success says Demo — no booking sent.
+Reuse First Day Workshop typography, semantic colors, primary/secondary buttons, input/focus states, selected cards, summary and errors. Show the selected design system in the project before building.

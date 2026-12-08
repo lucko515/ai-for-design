@@ -1,0 +1,1 @@
+Repair the two demonstrated defects in exercises/repair/logic.js with the smallest change. Preserve the existing API and the valid/empty-kit behavior. Do not change tests, fixtures, styling or the reference app. Rerun npm run test:repair. Show the exact diff and explain why both the over-budget path and failure recovery now satisfy the contract.

@@ -1,0 +1,1 @@
+Review the proposed theme and implementation against the unchanged acceptance contract. Distinguish model output from measured results. Keep a record of model identifier, prompt, relevant settings, elapsed time and validation outcome. If the theme fails a contrast pair, change only the offending colors and rerun the validator. Do not weaken the validator.

@@ -1,0 +1,63 @@
+{
+  "preparedOn": "2026-12-07",
+  "referenceUnitTests": 14,
+  "referenceBrowserFile": 22,
+  "referenceBrowserHTTP": 22,
+  "repairInitialExpectedFailures": 2,
+  "repairInitialPasses": 2,
+  "solutionUnitTests": 4,
+  "solutionBrowserChecks": 22,
+  "localModel": "Actual Ollama qwen2.5:3b generation rejected; targeted repair accepted. See ../local-model-run/.",
+  "limits": [
+    "Cloud generation not rehearsed in signed-in vendor accounts.",
+    "No complete timed 120-minute run or native PowerPoint playback claimed.",
+    "Checks are not a complete accessibility audit.",
+    "Dyad command-menu extension and live coding-agent repair were not executed."
+  ],
+  "details": {
+    "reference-unit": {
+      "exitCode": 0,
+      "expectedExitCode": 0
+    },
+    "repair-initial": {
+      "exitCode": 1,
+      "expectedExitCode": 1
+    },
+    "repair-solution": {
+      "exitCode": 0,
+      "expectedExitCode": 0
+    },
+    "exercise-reset": {
+      "pass": true,
+      "backupPreserved": true,
+      "seedRestored": true
+    }
+  },
+  "updatedOn": "2026-12-08",
+  "dyadSmokeTest": {
+    "version": "1.25.0",
+    "provider": "Ollama",
+    "model": "qwen3.5:9b-q4_K_M",
+    "verified": [
+      "UI project import",
+      "Real local-model edit of server startup message",
+      "Embedded preview loads",
+      "11-point kit blocks continuation",
+      "9-point kit reaches details"
+    ],
+    "scope": "Smoke test of one prepared project, not full demo rehearsal."
+  },
+  "designSystemRevision": {
+    "promptFiles": 25,
+    "demos": 6,
+    "preparedSecondApp": "app/team-spaces.html",
+    "checks": [
+      "Capacity filter",
+      "Missing-time validation",
+      "Review and Back preserve choices",
+      "Honest demo confirmation",
+      "No-match state",
+      "320px layout"
+    ]
+  }
+}
